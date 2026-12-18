@@ -40,3 +40,7 @@ css/style.css       Landing page styles
 404.html            Custom 404 page
 .nojekyll           Tells GitHub Pages to skip Jekyll
 ```
+
+## License
+
+Code is under the [MIT License](LICENSE). Do By Friday and its episode content belong to its hosts.
